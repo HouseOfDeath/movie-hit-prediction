@@ -45,7 +45,7 @@ This project performs a full exploratory data analysis (EDA) on the TMDB 5000 Mo
 - **Algorithm:** Random Forest Classifier
 - **Target:** HIT if revenue > budget × 2, else FLOP
 - **Train/Test Split:** 80% / 20%
-- **Accuracy:** ~75%
+- **Accuracy:** ~68.52%
 - **Top Features:** Popularity, Budget, Runtime
 
 ---
